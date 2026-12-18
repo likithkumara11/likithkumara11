@@ -65,9 +65,9 @@ A conversational AI assistant built directly into NetSuite, delivered before Ora
 
 | Solution | Business Outcome |
 |---|---|
-| **Vendor Bill Control Center** | Automated 3-way match across purchase order, item receipt and vendor bill, with exception handling, approval routing, bill creation and PDF reporting |
-| **Purchase Order Dashboard** | Real-time view of open purchase orders by arrival date, with quantity summaries that support buying decisions |
-| **Prebook Sales Projections** | Converts customer prebook data into sales projections with year-over-year comparison for demand planning |
+| **[Vendor Bill Control Center](https://github.com/likithkumara11/vendor-bill-control-center)** | Automated 3-way match across purchase order, item receipt and vendor bill, with exception handling, approval routing, bill creation and PDF reporting |
+| **[Purchase Order Dashboard](https://github.com/likithkumara11/purchase-order-dashboard)** | Real-time view of open purchase orders by arrival date, with quantity summaries that support buying decisions |
+| **[Prebook Sales Projections](https://github.com/likithkumara11/prebook-sales-projections)** | Converts customer prebook data into sales projections with year-over-year comparison for demand planning |
 
 ## Technology
 
