@@ -9,7 +9,7 @@
 
 ## About
 
-NetSuite Administrator and Business Systems Analyst with about five years of experience across ERP configuration, SuiteScript development, systems integration and business process automation. I design operational systems that replace spreadsheet-driven workflows with governed, auditable processes inside the ERP.
+NetSuite Solutions Expert and Business Systems Analyst with about five years of experience across ERP configuration, SuiteScript development, systems integration and business process automation. I design operational systems that replace spreadsheet-driven workflows with governed, auditable processes inside the ERP.
 
 My current focus is applied AI for ERP: LLM-powered assistants that use retrieval-augmented generation (RAG) and tool calling over live business data, with human-in-the-loop approval before any change is written back to the system of record.
 
