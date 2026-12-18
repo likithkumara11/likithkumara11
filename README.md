@@ -60,6 +60,18 @@ A conversational AI assistant built directly into NetSuite, delivered before Ora
 
 </td>
 </tr>
+<tr>
+<td colspan="3" valign="top">
+
+### [Subscription Revenue Lifecycle](https://github.com/likithkumara11/subscription-revenue-lifecycle) · [Live demo](https://likithkumara11.github.io/subscription-revenue-lifecycle/)
+**Quote to cash to close for subscription software, modeled on NetSuite ARM**
+
+End-to-end finance model of a company selling term licenses, SaaS, perpetual licenses with maintenance, usage and services. Covers ASC 606 allocation by standalone selling price, revenue plans, billing schedules, GL entries, unbilled receivable vs deferred revenue reclassification, month-end close with a deferred revenue rollforward, ARR, RPO and multi-book, with every number checked by an automated tie-out.
+
+`ASC 606` `NetSuite ARM` `Order to Cash` `Record to Report` `JavaScript`
+
+</td>
+</tr>
 </table>
 
 ## Additional Automations
