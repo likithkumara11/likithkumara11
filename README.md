@@ -2,7 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F4C81,100:00A3A1&height=170&section=header&text=Likith%20Kumar%20(Loki)&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=NetSuite%20Solutions%20Expert%20%E2%80%A2%20Business%20Systems%20Analyst%20%E2%80%A2%20Applied%20AI%20for%20ERP&descAlignY=68&descSize=17" width="100%"/>
 
-<a href="https://www.linkedin.com/in/likith-kumar"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/likith-kumar"><img src="https://img.shields.io/badge/LinkedIn-likith--kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:Lkumar779@gmail.com"><img src="https://img.shields.io/badge/Gmail-Lkumar779%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://img.shields.io/badge/Oracle%20NetSuite-SuiteFoundation%20Certified-C74634?style=for-the-badge&logo=oracle&logoColor=white"/>
 
 </div>
