@@ -23,6 +23,7 @@ My current focus is applied AI for ERP: LLM-powered assistants that use retrieva
 
 - Building AI-enabled planning and automation solutions on NetSuite
 - Designing and building custom websites for small businesses: responsive design, online booking and payments, product galleries and simple content management
+- Latest website: [Orange Homes Guest House](https://github.com/likithkumara11/orange-homes-guest-house), a mobile-first site for a daily-stay guest house ([live demo](https://likithkumara11.github.io/orange-homes-guest-house/), sample details)
 
 ## Featured Projects
 
@@ -63,11 +64,11 @@ A conversational AI assistant built directly into NetSuite, delivered before Ora
 
 ## Additional Automations
 
-| Solution | Business Outcome |
-|---|---|
-| **[Vendor Bill Control Center](https://github.com/likithkumara11/vendor-bill-control-center)** | Automated 3-way match across purchase order, item receipt and vendor bill, with exception handling, approval routing, bill creation and PDF reporting |
-| **[Purchase Order Dashboard](https://github.com/likithkumara11/purchase-order-dashboard)** | Real-time view of open purchase orders by arrival date, with quantity summaries that support buying decisions |
-| **[Prebook Sales Projections](https://github.com/likithkumara11/prebook-sales-projections)** | Converts customer prebook data into sales projections with year-over-year comparison for demand planning |
+| Solution | What It Does | Business Benefits |
+|---|---|---|
+| **[Vendor Bill Control Center](https://github.com/likithkumara11/vendor-bill-control-center)** | Compares every purchase order, item receipt and vendor bill line on one screen, flags quantity and price differences with their dollar impact, and routes each exception to buying or receiving | Catches short shipments and price increases before bills are paid, lets accounts payable approve matched lines and create bills in bulk, and keeps a clear audit trail for every exception |
+| **[Purchase Order Dashboard](https://github.com/likithkumara11/purchase-order-dashboard)** | Shows all open purchase order lines grouped by expected arrival date, with live totals for ordered, received and open quantity by vendor, date and category | Replaces several saved searches and a hand-kept spreadsheet, warns buyers early about late or short deliveries, and helps receiving plan staff and dock space for busy days |
+| **[Prebook Sales Projections](https://github.com/likithkumara11/prebook-sales-projections)** | Rolls customer prebooks up by item and compares each item to the same season last year, in units and percent | Gives sales and planning an early, shared view of seasonal demand, so production and purchasing can be adjusted in time, reducing leftover stock and stockouts |
 
 ## Technology
 
